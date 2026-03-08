@@ -1,0 +1,155 @@
+name: StaffCore
+version: '1.0.0'
+main: me.staffcore.staffCore.StaffCore
+api-version: '1.21'
+commands:
+  staffcore:
+    description: Shows the StaffCore command list.
+    usage: /staffcore
+    aliases: [StaffCore]
+    permission: staffcore.staffcore
+  punish:
+    description: Open's the punish GUI.
+    usage: /punish <player>
+    permission: staffcore.punish
+  unmute:
+    description: Unmute's a player.
+    usage: /unmute <player>
+    permission: staffcore.unmute
+  unban:
+    description: Unban's a player.
+    usage: /unban <player>
+    permission: staffcore.unban
+  unban-ip:
+    description: Unban's an IP address.
+    usage: /unban-ip <player|ip>
+    permission: staffcore.unbanip
+  warn:
+    description: Warns a Player.
+    usage: /warn <player> <reason>
+    permission: staffcore.warn
+  warn-list:
+    description: Show's all Warns.
+    usage: /warn-list
+    permission: staffcore.warnlist
+  warn-check:
+    description: Shows Warn of one Player.
+    usage: /warn-check <player>
+    permission: staffcore.warncheck
+  unwarn:
+    description: Remove's Warn from a Player.
+    usage: /unwarn <player>
+    permission: staffcore.unwarn
+  freeze:
+    description: Freeze's a player.
+    usage: /freeze <player>
+    permission: staffcore.freeze
+  unfreeze:
+    description: Unfreeze's a player.
+    usage: /unfreeze <player>
+    permission: staffcore.unfreeze
+  invlock:
+    description: Lock or unlock a player's inventory.
+    usage: /invlock <player>
+    permission: staffcore.invlock
+  invsee:
+    description: View a player's inventory.
+    usage: /invsee <player|offline player>
+    permission: staffcore.invsee
+  endersee:
+    description: View a player's Ender Chest.
+    usage: /endersee <player|offline player>
+    permission: staffcore.endersee
+  tp:
+    description: Teleport to a player.
+    usage: /tp <player>
+    permission: staffcore.tp
+  tphere:
+    description: Teleport a player to you.
+    usage: /tphere <player>
+    permission: staffcore.tphere
+  staffmode:
+    description: Toggle's StaffMode.
+    usage: /staffmode
+    permission: staffcore.staffmode
+  vanish:
+    description: Make's You Invisible.
+    usage: /vanish
+    permission: staffcore.vanish
+permissions:
+  staffcore.*:
+    description: Gives access to all StaffCore commands
+    default: op
+    children:
+      staffcore.staffcore: true
+      staffcore.punish: true
+      staffcore.unmute: true
+      staffcore.unban: true
+      staffcore.unbanip: true
+      staffcore.warn: true
+      staffcore.warnlist: true
+      staffcore.warncheck: true
+      staffcore.unwarn: true
+      staffcore.freeze: true
+      staffcore.unfreeze: true
+      staffcore.invlock: true
+      staffcore.invsee: true
+      staffcore.endersee: true
+      staffcore.tp: true
+      staffcore.tphere: true
+      staffcore.staffmode: true
+      staffcore.vanish: true
+  staffcore.staffcore:
+    description: Allows /staffcore
+    default: op
+  staffcore.punish:
+    description: Allows /punish
+    default: op
+  staffcore.unmute:
+    description: Allows /unmute
+    default: op
+  staffcore.unban:
+    description: Allows /unban
+    default: op
+  staffcore.unbanip:
+    description: Allows /unban-ip
+    default: op
+  staffcore.warn:
+    description: Allows /warn
+    default: op
+  staffcore.warnlist:
+    description: Allows /warn-list
+    default: op
+  staffcore.warncheck:
+    description: Allows /warn-check
+    default: op
+  staffcore.unwarn:
+    description: Allows /unwarn
+    default: op
+  staffcore.freeze:
+    description: Allows /freeze
+    default: op
+  staffcore.unfreeze:
+    description: Allows /unfreeze
+    default: op
+  staffcore.invlock:
+    description: Allows /invlock
+    default: op
+  staffcore.invsee:
+    description: Allows /invsee
+    default: op
+  staffcore.endersee:
+    description: Allows /endersee
+    default: op
+  staffcore.tp:
+    description: Allows /tp
+    default: op
+  staffcore.tphere:
+    description: Allows /tphere
+    default: op
+  staffcore.staffmode:
+    description: Allows toggling staff mode
+    default: op
+  staffcore.vanish:
+    description: Allows toggling vanish mode
+    default: op
